@@ -1,14 +1,15 @@
 # Veloce Storefront
 
-A premium automobile dealership storefront built with Next.js 15. Features a curated vehicle inventory browser with advanced filtering, smooth animations, and bilingual support (English/Spanish).
+A premium automobile dealership storefront built with Next.js 16. Features a curated vehicle inventory browser with advanced filtering, smooth animations, and bilingual support (English/Spanish).
 
 ## Technology Stack
 
 | Layer         | Technology                                       |
 | ------------- | ------------------------------------------------ |
-| Framework     | Next.js 15 (App Router)                          |
+| Framework     | Next.js 16 (App Router), React 19                |
 | Styling       | Tailwind CSS 4                                   |
 | Animation     | GSAP, Lenis (smooth scroll)                      |
+| 3D            | Spline (`@splinetool/react-spline`) in the hero  |
 | i18n          | next-intl v4.8.3                                 |
 | Language      | TypeScript 5                                     |
 
