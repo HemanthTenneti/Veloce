@@ -2,6 +2,8 @@
 
 A premium automobile dealership storefront built with Next.js 16. Features a curated vehicle inventory browser with advanced filtering, smooth animations, and bilingual support (English/Spanish).
 
+**Project page:** [10eti.dev/projects/veloce](https://10eti.dev/projects/veloce) by Hemanth Tenneti
+
 ## Technology Stack
 
 | Layer         | Technology                                       |
